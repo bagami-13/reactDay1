@@ -1,0 +1,49 @@
+body{
+    background:url('background.jpg') no-repeat;
+			background-size: cover;
+			padding:50px;
+            overflow: hidden;
+}
+
+.first{
+    background-color: lightcyan;
+    height: 50px;
+    width: 1000px;
+    margin-left: 140px;
+    margin-top: 80px;
+    border-radius: 5px;
+    align-content: center;
+    justify-content: center;
+   justify-items: center;
+   align-items: center;
+   padding-top: 10px;
+   font-size: 20px;
+    color: green;
+
+}
+.second{
+    background-color: white;
+    height: 130px;
+    width: 1000px;
+    margin-left: 140px;
+   
+    border-radius: 5px;
+}
+
+.form-control{
+    width: 300px;
+    padding-right: 100px;
+}
+.col-md-4{
+    margin-left: 1059px ;
+   
+}
+
+.btn :hover{
+    background-color: green;
+}
+
+.btn{
+    background-color: lightcyan;
+    color: green;
+}
